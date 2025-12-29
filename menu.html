@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | The Rainy Roof Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .menu-category {
+            margin-bottom: 4rem;
+        }
+        .menu-category h3 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .menu-item {
+            background: #222;
+            padding: 1.5rem;
+            border-radius: 8px;
+            transition: var(--transition);
+            border: 1px solid #333;
+        }
+        .menu-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            border-bottom: 1px dashed #555;
+            padding-bottom: 0.5rem;
+        }
+        .item-name {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #fff;
+        }
+        .item-price {
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .item-desc {
+            font-size: 0.9rem;
+            color: #aaa;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <h1>The Rainy Roof</h1>
+                <span>দ্যা রেইনি রুফ রেস্টুরেন্ট</span>
+            </a>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="height: 50vh; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1544025162-d76690b609aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content reveal">
+            <h1>Our Menu</h1>
+            <p>Exquisite flavors for every palate.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="menu-category reveal">
+            <h3>Appetizers</h3>
+            <div class="menu-grid reveal-group">
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Crispy Calamari</span>
+                        <span class="item-price">৳ 450</span>
+                    </div>
+                    <p class="item-desc">Golden fried squid rings served with tartar sauce.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Chicken Satay</span>
+                        <span class="item-price">৳ 380</span>
+                    </div>
+                    <p class="item-desc">Grilled chicken skewers with peanut dipping sauce.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Mushroom Soup</span>
+                        <span class="item-price">৳ 320</span>
+                    </div>
+                    <p class="item-desc">Creamy wild mushroom soup with truffle oil.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-category reveal">
+            <h3>Main Course</h3>
+            <div class="menu-grid reveal-group">
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Grilled Salmon</span>
+                        <span class="item-price">৳ 1200</span>
+                    </div>
+                    <p class="item-desc">Pan-seared salmon fillet with asparagus and lemon butter sauce.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Beef Steak</span>
+                        <span class="item-price">৳ 1500</span>
+                    </div>
+                    <p class="item-desc">Premium ribeye steak cooked to perfection with mashed potatoes.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Chicken Biryani</span>
+                        <span class="item-price">৳ 550</span>
+                    </div>
+                    <p class="item-desc">Traditional aromatic rice dish with tender chicken pieces.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Pasta Alfredo</span>
+                        <span class="item-price">৳ 650</span>
+                    </div>
+                    <p class="item-desc">Fettuccine pasta in a rich creamy parmesan sauce.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-category reveal">
+            <h3>Desserts</h3>
+            <div class="menu-grid reveal-group">
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Chocolate Lava Cake</span>
+                        <span class="item-price">৳ 350</span>
+                    </div>
+                    <p class="item-desc">Warm chocolate cake with a molten center, served with vanilla ice cream.</p>
+                </div>
+                <div class="menu-item reveal">
+                    <div class="item-header">
+                        <span class="item-name">Cheesecake</span>
+                        <span class="item-price">৳ 400</span>
+                    </div>
+                    <p class="item-desc">Classic New York style cheesecake with berry compote.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="reveal" style="text-align: center; margin-top: 3rem;">
+            <a href="contact.html" class="btn btn-primary">Book a Table to Taste</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Rainy Roof</h3>
+                <p>12th Floor, 7-9 Bangladesh Textile Mills Corporation Bhaban, Dhaka 1215</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>01716-880888</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>12:00 PM – 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 The Rainy Roof Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

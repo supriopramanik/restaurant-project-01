@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Rainy Roof Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+        .contact-info-box {
+            background: #222;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        .info-item {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: flex-start;
+        }
+        .info-item i {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            margin-top: 5px;
+        }
+        .info-item h4 {
+            margin: 0 0 0.5rem 0;
+            color: #fff;
+        }
+        .info-item p {
+            margin: 0;
+            color: #ccc;
+        }
+        .map-container {
+            height: 400px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <h1>The Rainy Roof</h1>
+                <span>দ্যা রেইনি রুফ রেস্টুরেন্ট</span>
+            </a>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="height: 40vh; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1424847651672-bf202175b63a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content reveal">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact-container">
+            <div class="contact-info-box reveal">
+                <div class="section-title" style="text-align: left; margin-bottom: 2rem;">
+                    <h2>Get in Touch</h2>
+                </div>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>12th Floor, 7-9 Bangladesh Textile Mills Corporation Bhaban, Dhaka 1215</p>
+                        <p style="font-size: 0.8rem; margin-top: 5px;">Location Code: Q92V+8J, Dhaka</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p><a href="tel:+8801716880888">01716-880888</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@rainyroof.com">info@rainyroof.com</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Monday – Sunday</p>
+                        <p>12:00 PM – 11:00 PM</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <a href="tel:+8801716880888" class="btn btn-primary" style="width: 100%; display: block; text-align: center;">Call Now</a>
+                </div>
+            </div>
+
+            <div class="map-container reveal">
+                <!-- Embedding Google Maps with the provided address -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.868673684364!2d90.3938!3d23.7521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8a2f0000001%3A0x0!2sBangladesh%20Textile%20Mills%20Corporation!5e0!3m2!1sen!2sbd!4v1640000000000!5m2!1sen!2sbd" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Rainy Roof</h3>
+                <p>12th Floor, 7-9 Bangladesh Textile Mills Corporation Bhaban, Dhaka 1215</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>01716-880888</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>12:00 PM – 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 The Rainy Roof Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews | The Rainy Roof Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .review-card {
+            background: #222;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--primary-color);
+        }
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            background-color: #444;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 1rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        .reviewer-info h4 {
+            margin: 0;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+        .stars {
+            color: #f1c40f;
+            font-size: 0.9rem;
+        }
+        .review-text {
+            font-style: italic;
+            color: #ccc;
+        }
+        .overall-rating {
+            text-align: center;
+            margin-bottom: 3rem;
+            background: #222;
+            padding: 2rem;
+            border-radius: 8px;
+        }
+        .big-rating {
+            font-size: 4rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <h1>The Rainy Roof</h1>
+                <span>দ্যা রেইনি রুফ রেস্টুরেন্ট</span>
+            </a>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reviews.html" class="active">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" style="height: 40vh; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="hero-content reveal">
+            <h1>Customer Reviews</h1>
+            <p>What our guests are saying about us.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="overall-rating reveal">
+            <span class="big-rating">4.3</span>
+            <div class="stars" style="font-size: 1.5rem; margin: 10px 0;">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+            </div>
+            <p>Based on 561+ Reviews</p>
+        </div>
+
+        <div class="reveal-group" style="max-width: 800px; margin: 0 auto;">
+            <div class="review-card reveal">
+                <div class="review-header">
+                    <div class="reviewer-avatar">RK</div>
+                    <div class="reviewer-info">
+                        <h4>Rahim Khan</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"Amazing rooftop view! The ambiance is perfect for a romantic dinner. The food was delicious, especially the grilled salmon. Highly recommended!"</p>
+            </div>
+
+            <div class="review-card reveal">
+                <div class="review-header">
+                    <div class="reviewer-avatar">SA</div>
+                    <div class="reviewer-info">
+                        <h4>Sadia Ahmed</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"Great place to hang out with friends. The staff is very polite and the service is quick. A bit pricey but worth the experience."</p>
+            </div>
+
+            <div class="review-card reveal">
+                <div class="review-header">
+                    <div class="reviewer-avatar">TI</div>
+                    <div class="reviewer-info">
+                        <h4>Tanvir Islam</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"One of the best fine dining restaurants in Dhaka. The interior is classy and the rooftop breeze is refreshing. Will visit again."</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Rainy Roof</h3>
+                <p>12th Floor, 7-9 Bangladesh Textile Mills Corporation Bhaban, Dhaka 1215</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>01716-880888</p>
+            </div>
+            <div class="footer-section">
+                <h3>Opening Hours</h3>
+                <p>12:00 PM – 11:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 The Rainy Roof Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
