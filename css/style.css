@@ -126,10 +126,10 @@ nav a:hover, nav a.active {
     cursor: pointer;
 }
 
-/* Hero Section */
+/*  Section */
 .hero {
     height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Placeholder Image */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://scontent.fdac207-1.fna.fbcdn.net/v/t39.30808-6/539357793_1212720840870130_2574154910534264732_n.jpg?_nc_cat=109&_nc_cb=99be929b-f3b7c874&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeEuHX27X76FRpgODvTGAvqs3UaPMmycjeTdRo8ybJyN5L3mbvZKjpoSatZFl8XtZ7TPFPM0H-T6AQDvQ3mtmGPl&_nc_ohc=hYlAzKqYaQUQ7kNvwHvy56g&_nc_oc=Admda8SB5SNsW414UGMXZVRSCmByDj46g3SFHEMl6xAoTsKSOLoQrzQ486bePRx9YpQ&_nc_zt=23&_nc_ht=scontent.fdac207-1.fna&_nc_gid=tKeTzWXIULVsoQkECglwnA&oh=00_AfkguXuI4t3FVDvGpmdAfobeOGhJGd0ONNE3SBFBgZnUzg&oe=69585176'); /* Placeholder Image */
     background-size: cover;
     background-position: center;
     display: flex;
@@ -297,3 +297,4 @@ footer {
         font-size: 1.5rem;
     }
 }
+
